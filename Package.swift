@@ -22,7 +22,7 @@ let package = Package(
 			name: "rcheevos",
 			dependencies: [],
 			path: ".",
-			exclude: ["src/rc_libretro.c", "src/rc_client_external.c"],
+			exclude: ["src/rc_libretro.c", "src/rc_client.c", "src/rc_client_external.c"],
 			sources: ["include", "src", "src/rcheevos", "src/rapi", "src/rhash"],
 			publicHeadersPath: "include",
 			cSettings: [
